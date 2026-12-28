@@ -49,4 +49,14 @@ Python · pandas · NumPy · scikit-learn · Jupyter Notebook
 
 ## Fuente de datos
 
-Versión adaptada del dataset [Ad Display/Click Data on Taobao.com](https://tianchi.aliyun.com/dataset/56), de Alibaba/Tianchi. Proyecto realizado en equipo.
+Versión adaptada del dataset [Ad Display/Click Data on Taobao.com](https://tianchi.aliyun.com/dataset/56), de Alibaba/Tianchi.
+
+## Disponibilidad de los datos
+
+El análisis utiliza una versión adaptada del dataset Ad Display/Click Data on Taobao.com. El archivo de datos no se incluye en el repositorio.
+
+El notebook conserva el código, las visualizaciones y los resultados de la ejecución completa, por lo que es posible consultar y evaluar el análisis sin descargar el dataset.
+
+## Notebook
+
+[Consultar el análisis completo](pctr_feature_selection.ipynb)
