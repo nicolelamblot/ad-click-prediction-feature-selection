@@ -1,6 +1,17 @@
-.venv/
+# Datos
 data/
+*.parquet
+
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos temporales
 .ipynb_checkpoints/
 __pycache__/
+*.pyc
 
-/notebooks/taobao-tp-*.parquet
+# Configuración local
+.env
+.DS_Store
+Thumbs.db
